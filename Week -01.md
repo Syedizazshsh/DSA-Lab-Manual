@@ -52,4 +52,4 @@ int main() {
     return 0;
 }
 ## Outpu
-![Output](IMG_20261210_005006.png)
+IMG_20261210_005006.png
