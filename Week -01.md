@@ -51,6 +51,5 @@ int main() {
     list.printLast();
     return 0;
 }
-## Output
-
-![Output](Week-01-Output.png)
+## Outpu
+![Output](IMG_20261210_005006.png)
