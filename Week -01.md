@@ -51,5 +51,4 @@ int main() {
     list.printLast();
     return 0;
 }
-## Outpu
-IMG_20261210_005006.png
+
