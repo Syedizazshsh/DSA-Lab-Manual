@@ -51,4 +51,4 @@ int main() {
     list.printLast();
     return 0;
 }
-
+--IMG_20261210_005006.png...
