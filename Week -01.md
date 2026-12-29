@@ -51,3 +51,4 @@ int main() {
     list.printLast();
     return 0;
 }
+Screenshot_20261229-113958.png
